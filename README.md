@@ -68,5 +68,3 @@ La suite incluida contiene **29 pruebas**, ejecutadas correctamente con Java 17.
 ## Alcance
 
 Aplicacion de consola, sin dependencias externas ni base de datos. Los cambios permanecen en memoria durante la ejecucion y se reinician al cerrar el programa.
-
-El informe Word se entrega por separado e incluye el diagrama UML, la explicacion del codigo, los resultados de las pruebas y las referencias bibliograficas. La grabacion debe agregarse al informe antes de la entrega.
