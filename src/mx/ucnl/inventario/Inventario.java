@@ -15,14 +15,14 @@ public final class Inventario {
     public void registrar(Producto producto) {
         if (producto == null) throw new IllegalArgumentException("El producto es obligatorio.");
         if (productos.putIfAbsent(producto.getCodigo(), producto) != null) {
-            throw new IllegalArgumentException("Ya existe un producto con ese c�digo.");
+            throw new IllegalArgumentException("Ya existe un producto con ese codigo.");
         }
     }
 
     public Producto buscar(String codigo) {
-        String clave = Producto.textoObligatorio(codigo, "C�digo").toUpperCase(Locale.ROOT);
+        String clave = Producto.textoObligatorio(codigo, "Codigo").toUpperCase(Locale.ROOT);
         Producto producto = productos.get(clave);
-        if (producto == null) throw new IllegalArgumentException("No se encontr� el producto: " + clave);
+        if (producto == null) throw new IllegalArgumentException("No se encontro el producto: " + clave);
         return producto;
     }
 

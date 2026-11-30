@@ -56,4 +56,4 @@ Inventario "1" o-- "0..*" Producto : agrupa
 Main ..> Inventario : utiliza
 ```
 
-El tri�ngulo continuo indica herencia; el tri�ngulo con l�nea discontinua indica realizaci�n de interfaz. El rombo vac�o representa agregaci�n: los productos pueden existir fuera del inventario. El asterisco identifica m�todos abstractos. Se omiten constructores, getters y clases auxiliares de pruebas para facilitar la lectura.
+El triangulo continuo indica herencia; el triangulo con linea discontinua indica realizacion de interfaz. El rombo vacio representa agregacion: los productos pueden existir fuera del inventario. El asterisco identifica metodos abstractos. Se omiten constructores, getters y clases auxiliares de pruebas para facilitar la lectura.

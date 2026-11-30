@@ -4,8 +4,8 @@ import java.math.BigDecimal;
 import java.util.Locale;
 
 /**
- * Clase abstracta: re�ne el estado y las operaciones comunes.
- * No se instancia directamente; sus clases derivadas completan los m�todos abstractos.
+ * Clase abstracta: reune el estado y las operaciones comunes.
+ * No se instancia directamente; sus clases derivadas completan los metodos abstractos.
  */
 public abstract class Producto implements Valorable {
     private final String codigo;
@@ -14,10 +14,10 @@ public abstract class Producto implements Valorable {
     private int cantidad;
 
     protected Producto(String codigo, String nombre, BigDecimal precio, int cantidad) {
-        this.codigo = textoObligatorio(codigo, "C�digo").toUpperCase(Locale.ROOT);
+        this.codigo = textoObligatorio(codigo, "Codigo").toUpperCase(Locale.ROOT);
         this.nombre = textoObligatorio(nombre, "Nombre");
         if (precio == null || precio.signum() < 0 || precio.stripTrailingZeros().scale() > 2) {
-            throw new IllegalArgumentException("El precio debe ser no negativo y tener m�ximo dos decimales.");
+            throw new IllegalArgumentException("El precio debe ser no negativo y tener maximo dos decimales.");
         }
         if (cantidad < 0) throw new IllegalArgumentException("La cantidad no puede ser negativa.");
         this.precio = precio.setScale(2);
@@ -29,11 +29,11 @@ public abstract class Producto implements Valorable {
         return texto.trim();
     }
 
-    // Cada subclase implementa la misma operaci�n con su comportamiento particular.
+    // Cada subclase implementa la misma operacion con su comportamiento particular.
     public abstract String obtenerTipo();
     public abstract String obtenerDetalles();
 
-    /** Implementaci�n compartida del contrato Valorable; BigDecimal evita errores de redondeo binario. */
+    /** Implementacion compartida del contrato Valorable; BigDecimal evita errores de redondeo binario. */
     @Override
     public BigDecimal calcularValorInventario() {
         return precio.multiply(BigDecimal.valueOf(cantidad));
@@ -56,7 +56,7 @@ public abstract class Producto implements Valorable {
     public BigDecimal getPrecio() { return precio; }
     public int getCantidad() { return cantidad; }
 
-    /** La llamada a obtenerDetalles se resuelve seg�n la clase real del objeto. */
+    /** La llamada a obtenerDetalles se resuelve segun la clase real del objeto. */
     @Override
     public String toString() {
         return String.format("%s | %s | %s | Precio: $%s | Stock: %d | Valor: $%s%n  %s",

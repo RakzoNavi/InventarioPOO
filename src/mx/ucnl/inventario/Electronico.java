@@ -2,7 +2,7 @@ package mx.ucnl.inventario;
 
 import java.math.BigDecimal;
 
-/** Hereda de Producto y a�ade la marca y los meses de garant�a. */
+/** Hereda de Producto y anade la marca y los meses de garantia. */
 public final class Electronico extends Producto {
     private final String marca;
     private final int mesesGarantia;
@@ -11,12 +11,12 @@ public final class Electronico extends Producto {
                        String marca, int mesesGarantia) {
         super(codigo, nombre, precio, cantidad);
         this.marca = textoObligatorio(marca, "Marca");
-        if (mesesGarantia < 0) throw new IllegalArgumentException("La garant�a no puede ser negativa.");
+        if (mesesGarantia < 0) throw new IllegalArgumentException("La garantia no puede ser negativa.");
         this.mesesGarantia = mesesGarantia;
     }
 
-    @Override public String obtenerTipo() { return "Electr�nico"; }
+    @Override public String obtenerTipo() { return "Electronico"; }
     @Override public String obtenerDetalles() {
-        return "Marca: " + marca + "; garant�a: " + mesesGarantia + " meses.";
+        return "Marca: " + marca + "; garantia: " + mesesGarantia + " meses.";
     }
 }
