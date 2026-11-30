@@ -1,0 +1,106 @@
+SISTEMA DE GESTIÓN DE INVENTARIOS
+Datos de ejemplo cargados. Los cambios se conservan solo durante esta ejecución.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Tipo: 1 Electrónico, 2 Alimento, 3 Ropa: Código: Nombre: Precio unitario: Cantidad inicial: Talla: Material: Producto registrado.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Código: Unidades de entrada: Entrada registrada. Stock: 5
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Código: Unidades de salida: Salida registrada. Stock: 3
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Código: R002 | Pantalon | Ropa | Precio: $400.50 | Stock: 3 | Valor: $1201.50
+  Talla: 32; material: Mezclilla.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Electrónico -> Marca: Genérica; garantía: 12 meses.
+Alimento -> Caducidad: 2027-12-31.
+Ropa -> Talla: CH; material: Algodón.
+Ropa -> Talla: 32; material: Mezclilla.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Código: Unidades de salida: Error: Existencias insuficientes.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Código: Unidades de salida: Error: captura un número válido; usa punto decimal para el precio.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Tipo: 1 Electrónico, 2 Alimento, 3 Ropa: Código: Nombre: Precio unitario: Cantidad inicial: Caducidad AAAA-MM-DD: Error: la fecha debe existir y usar el formato AAAA-MM-DD.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Código: Producto eliminado.
+
+1. Listar
+2. Registrar producto
+3. Buscar
+4. Entrada
+5. Salida
+6. Eliminar
+7. Demostrar polimorfismo
+0. Salir
+Opción: Programa finalizado.

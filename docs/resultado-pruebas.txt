@@ -1,0 +1,30 @@
+OK 1: Despacho dinámico de los tres tipos
+OK 2: Detalles propios del electrónico
+OK 3: Detalles propios del alimento
+OK 4: Detalles propios de ropa
+OK 5: Contrato de interfaz Valorable
+OK 6: Total inicial exacto
+OK 7: Búsqueda normalizada
+OK 8: Código duplicado
+OK 9: Entrada de inventario
+OK 10: Salida de inventario
+OK 11: Total después de movimientos
+OK 12: Salida superior a stock
+OK 13: Stock intacto tras rechazo
+OK 14: Entrada cero
+OK 15: Salida negativa
+OK 16: Precio negativo
+OK 17: Precio con fracción de centavo
+OK 18: Stock inicial negativo
+OK 19: Nombre vacío
+OK 20: Garantía negativa
+OK 21: Código inexistente
+OK 22: Producto nulo
+OK 23: Caducidad antes de la fecha límite
+OK 24: Caducidad en la fecha límite
+OK 25: Caducidad después de la fecha límite
+OK 26: Desbordamiento de stock
+OK 27: Salida que agota existencias
+OK 28: Eliminación
+OK 29: Total de inventario vacío
+RESULTADO: 29 pruebas aprobadas; 0 fallos.

@@ -1,0 +1,22 @@
+DEMOSTRACIÓN DE POLIMORFISMO - InventarioPOO
+
+INVENTARIO
+E001 | Audífonos | Electrónico | Precio: $500.00 | Stock: 4 | Valor: $2000.00
+  Marca: Genérica; garantía: 12 meses.
+A001 | Arroz 1 kg | Alimento | Precio: $30.00 | Stock: 10 | Valor: $300.00
+  Caducidad: 2027-12-31.
+R001 | Playera | Ropa | Precio: $200.00 | Stock: 5 | Valor: $1000.00
+  Talla: CH; material: Algodón.
+Valor total: $3300.00
+
+Movimiento: entrada de 5 bolsas de arroz y salida de 1 audífono.
+
+INVENTARIO
+E001 | Audífonos | Electrónico | Precio: $500.00 | Stock: 3 | Valor: $1500.00
+  Marca: Genérica; garantía: 12 meses.
+A001 | Arroz 1 kg | Alimento | Precio: $30.00 | Stock: 15 | Valor: $450.00
+  Caducidad: 2027-12-31.
+R001 | Playera | Ropa | Precio: $200.00 | Stock: 5 | Valor: $1000.00
+  Talla: CH; material: Algodón.
+Valor total: $2950.00
+Validación esperada: Existencias insuficientes.
